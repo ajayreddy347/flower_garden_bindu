@@ -1,0 +1,19 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Dependencies & Logs
+node_modules/
+*.log
+
+# Secrets & Environment
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+credentials*.json

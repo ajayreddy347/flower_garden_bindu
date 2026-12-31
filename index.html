@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Flower Garden for Binduuuuuuuuuu</title>
+  <link rel="preload" href="assets/fonts/AlexBrush-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/Allura-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Allura&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+
+<body>
+  <main class="garden-stage">
+    <span style="font-family:'Alex Brush',cursive;position:absolute;opacity:0;pointer-events:none;"
+      aria-hidden="true">Happy New Year Binduuuuuuuuuu</span>
+    <span style="font-family:'Allura',cursive;position:absolute;opacity:0;pointer-events:none;"
+      aria-hidden="true">every flower led me to you</span>
+    <canvas id="garden-canvas" aria-label="3D Flower Garden Animation for Binduuuuuuuuuu"></canvas>
+    <div class="finale-backdrop" id="finale-backdrop" aria-hidden="true"></div>
+    <div class="finale-text" id="finale-text" aria-live="polite"></div>
+
+    <!-- Discreet audio control (respects browser autoplay policies) -->
+    <div class="audio-pill" id="audio-pill" title="Background music">
+      <button class="audio-btn" id="audio-toggle" aria-label="Toggle background music">
+        <span class="audio-icon" id="audio-icon">&#9834;</span>
+        <span class="audio-hint" id="audio-hint">Play Music</span>
+      </button>
+      <input type="range" class="audio-volume" id="audio-volume" min="0" max="100" value="55"
+        aria-label="Music volume" />
+    </div>
+  </main>
+
+  <script src="js/portrait-data.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
